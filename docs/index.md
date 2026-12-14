@@ -35,15 +35,15 @@ name is `twardown-py` (hyphen).
 
 ## What you get
 
-| Feature | Backed by | Default |
-|---------|-----------|---------|
-| Tables | `markdown.extensions.tables` | on |
-| Fenced code | `markdown.extensions.fenced_code` | on |
-| Syntax highlighting | `markdown.extensions.codehilite` | on |
-| Table of contents | `markdown.extensions.toc` | on |
-| Frontmatter metadata | `markdown.extensions.meta` | on |
-| Task lists | custom block processor | on |
-| `this_file` magic record | custom preprocessor | on |
+| Feature                  | Backed by                         | Default |
+| ------------------------ | --------------------------------- | ------- |
+| Tables                   | `markdown.extensions.tables`      | on      |
+| Fenced code              | `markdown.extensions.fenced_code` | on      |
+| Syntax highlighting      | `markdown.extensions.codehilite`  | on      |
+| Table of contents        | `markdown.extensions.toc`         | on      |
+| Frontmatter metadata     | `markdown.extensions.meta`        | on      |
+| Task lists               | custom block processor            | on      |
+| `this_file` magic record | custom preprocessor               | on      |
 
 Every feature has an `enable_*` toggle. See [Usage](usage.md).
 

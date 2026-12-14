@@ -21,16 +21,16 @@ html = md.convert(source_text)
 Pass any of the toggles as keyword arguments to `makeExtension`. All default to
 `True` except `filename`, which defaults to an empty string.
 
-| Option | Type | Purpose |
-|--------|------|---------|
-| `filename` | `str` | Value written into the `this_file` magic record |
-| `enable_tables` | `bool` | GFM tables |
-| `enable_fenced_code` | `bool` | Fenced code blocks |
-| `enable_code_highlighting` | `bool` | CodeHilite syntax highlighting |
-| `enable_toc` | `bool` | Table of contents |
-| `enable_meta` | `bool` | YAML-style frontmatter metadata |
-| `enable_task_lists` | `bool` | GitHub task lists |
-| `enable_magic_records` | `bool` | `this_file` magic record injection |
+| Option                     | Type   | Purpose                                         |
+| -------------------------- | ------ | ----------------------------------------------- |
+| `filename`                 | `str`  | Value written into the `this_file` magic record |
+| `enable_tables`            | `bool` | GFM tables                                      |
+| `enable_fenced_code`       | `bool` | Fenced code blocks                              |
+| `enable_code_highlighting` | `bool` | CodeHilite syntax highlighting                  |
+| `enable_toc`               | `bool` | Table of contents                               |
+| `enable_meta`              | `bool` | YAML-style frontmatter metadata                 |
+| `enable_task_lists`        | `bool` | GitHub task lists                               |
+| `enable_magic_records`     | `bool` | `this_file` magic record injection              |
 
 ```python
 md = markdown.Markdown(

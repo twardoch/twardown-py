@@ -9,24 +9,27 @@ description = "Python plugin for the Python Markdown ecosystem that provides an 
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
-authors = [
-    { name = "Adam Twardoch", email = "adam@twardoch.com" },
+authors = [{ name = "Adam Twardoch", email = "adam@twardoch.com" }]
+keywords = [
+  "markdown",
+  "python-markdown",
+  "extension",
+  "gfm",
+  "task-lists",
+  "frontmatter",
 ]
-keywords = ["markdown", "python-markdown", "extension", "gfm", "task-lists", "frontmatter"]
 classifiers = [
-    "Development Status :: 5 - Production/Stable",
-    "Intended Audience :: Developers",
-    "License :: OSI Approved :: MIT License",
-    "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
-    "Programming Language :: Python :: 3.11",
-    "Programming Language :: Python :: 3.12",
-    "Programming Language :: Python :: 3.13",
-    "Topic :: Text Processing :: Markup :: Markdown",
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Text Processing :: Markup :: Markdown",
 ]
-dependencies = [
-    "markdown>=3.5.0",
-]
+dependencies = ["markdown>=3.5.0"]
 
 [project.urls]
 Homepage = "https://github.com/twardoch/twardown-py"
@@ -36,13 +39,13 @@ Issues = "https://github.com/twardoch/twardown-py/issues"
 
 [project.optional-dependencies]
 dev = [
-    "pytest>=7.0.0",
-    "pytest-cov>=4.0.0",
-    "ruff>=0.3.0",
-    "mypy>=1.9.0",
-    "types-markdown>=3.5.0",
-    "build>=0.10.0",
-    "twine>=4.0.0",
+  "pytest>=7.0.0",
+  "pytest-cov>=4.0.0",
+  "ruff>=0.3.0",
+  "mypy>=1.9.0",
+  "types-markdown>=3.5.0",
+  "build>=0.10.0",
+  "twine>=4.0.0",
 ]
 
 [tool.hatch.version]
@@ -52,9 +55,7 @@ source = "vcs"
 packages = ["src/twardown_py"]
 
 [tool.hatch.envs.hatch-test]
-extra-dependencies = [
-    "pytest-cov>=4.0.0",
-]
+extra-dependencies = ["pytest-cov>=4.0.0"]
 
 [tool.pytest.ini_options]
 addopts = "-ra -q --cov=twardown_py --cov-report=xml"
